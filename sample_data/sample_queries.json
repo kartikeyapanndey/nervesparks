@@ -1,0 +1,80 @@
+{
+  "test_queries": [
+    {
+      "query": "artificial intelligence",
+      "expected_keywords": ["ai", "intelligence", "machine", "learning"],
+      "category": "technology"
+    },
+    {
+      "query": "machine learning algorithms",
+      "expected_keywords": ["algorithm", "model", "training", "data"],
+      "category": "technology"
+    },
+    {
+      "query": "data science insights",
+      "expected_keywords": ["data", "analysis", "insights", "statistics"],
+      "category": "analytics"
+    },
+    {
+      "query": "podcast discussion topics",
+      "expected_keywords": ["podcast", "discussion", "conversation", "topic"],
+      "category": "content"
+    },
+    {
+      "query": "speaker opinions",
+      "expected_keywords": ["speaker", "opinion", "view", "perspective"],
+      "category": "content"
+    },
+    {
+      "query": "business strategy",
+      "expected_keywords": ["business", "strategy", "planning", "management"],
+      "category": "business"
+    },
+    {
+      "query": "startup advice",
+      "expected_keywords": ["startup", "advice", "entrepreneur", "business"],
+      "category": "business"
+    },
+    {
+      "query": "technology trends",
+      "expected_keywords": ["technology", "trends", "innovation", "future"],
+      "category": "technology"
+    },
+    {
+      "query": "market analysis",
+      "expected_keywords": ["market", "analysis", "research", "trends"],
+      "category": "business"
+    },
+    {
+      "query": "personal development",
+      "expected_keywords": ["personal", "development", "growth", "improvement"],
+      "category": "lifestyle"
+    }
+  ],
+  "evaluation_criteria": {
+    "precision_threshold": 0.7,
+    "recall_threshold": 0.6,
+    "latency_threshold": 2.0,
+    "similarity_threshold": 0.7
+  },
+  "test_episodes": [
+    {
+      "episode_name": "AI_and_ML_Discussion",
+      "expected_speakers": ["Host", "AI_Expert", "ML_Researcher"],
+      "expected_duration": 3600,
+      "expected_topics": ["artificial intelligence", "machine learning", "algorithms"]
+    },
+    {
+      "episode_name": "Business_Strategy_Talk",
+      "expected_speakers": ["Host", "Business_Consultant", "Entrepreneur"],
+      "expected_duration": 2700,
+      "expected_topics": ["business strategy", "startup advice", "market analysis"]
+    },
+    {
+      "episode_name": "Data_Science_Insights",
+      "expected_speakers": ["Host", "Data_Scientist", "Analyst"],
+      "expected_duration": 3000,
+      "expected_topics": ["data science", "analytics", "statistics"]
+    }
+  ]
+} 
